@@ -1,1 +1,1 @@
-# Data-Structure-Assigment-2
+# DS-PRACTICAL-ASSIGNMENT-2
